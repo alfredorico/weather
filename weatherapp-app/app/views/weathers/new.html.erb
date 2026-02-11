@@ -1,0 +1,19 @@
+<h1>Weather Portal</h1>
+
+<%= render "shared/flash" %>
+
+<%= form_with model: @coordinates, url: weathers_path, method: :get do |f| %>
+  <div>
+    <%= f.label :latitude %>
+    <%= f.text_field :latitude%>
+  </div>
+
+  <div>
+    <%= f.label :longitude %>
+    <%= f.text_field :longitude %>
+  </div>
+
+  <div>
+    <%= f.submit "Get the weather" %>
+  </div>
+<% end %>

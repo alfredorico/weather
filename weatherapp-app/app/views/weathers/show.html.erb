@@ -1,0 +1,12 @@
+<h1>Weather Results</h1>
+
+<h2><%= @weather_data[:city] %>, <%= @weather_data[:country] %></h2>
+
+<dl>
+  <dt>Temperature</dt>
+  <dd><%= @weather_data[:temperature] %></dd>
+
+  <dt>Weather_data</dt>
+  <dd><%= @weather_data[:weather] %></dd>
+
+<%= link_to "Search Again", new_weather_path %>
