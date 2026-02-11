@@ -1,5 +1,7 @@
 # weatherapp
 
+A simple weather lookup app built with Rails 7. Enter geographic coordinates (latitude and longitude) and get real-time weather data — including city name, temperature, and current conditions — powered by the [OpenWeather API](https://openweathermap.org/api).
+
 A dockerized full-stack Rails web application with Hotwire.
 
 ## Tech Stack
